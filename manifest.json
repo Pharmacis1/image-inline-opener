@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Image Inline Opener",
+  "version": "2.0",
+  "description": "Forces images (jpg, jpeg, png) from a specific domain to open in a new tab instead of downloading.",
+  "permissions": [
+    "downloads",
+    "declarativeNetRequest",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
